@@ -350,38 +350,43 @@ Before pursuing my doctoral studies, I gained professional experience in both th
     </div>
   </div>
 
-  <!-- PAPER 6 -->
-  <div class="home-paper">
-    <div class="home-paper-title">
-      Social Capital and Local Economic Recovery: Evidence from the COVID-19 Shock
-    </div>
-    <div class="home-paper-authors">
-      With Timothy Zuahng and Caroline Welter.
-      <span class="home-paper-status">Work in progress.</span>
-    </div>
-    <div class="home-paper-actions">
-      <details class="home-abstract">
-        <summary>Abstract</summary>
-        <div class="home-abstract-text">
-          We study whether pre-existing social capital shapes local labor-market adjustment to
-          the COVID-19 shock. We combine a pre-pandemic county social-capital index with a
-          shift-share measure of COVID-19 exposure based on pre-pandemic industry structure
-          and national industry employment declines. We find little evidence that social capital
-          cushioned the initial employment shock. Instead, for a one-standard-deviation adverse
-          shock, one standard deviation higher social capital improves the relative employment
-          response by about 0.39 percent between impact and 2022–2023. Business dynamics
-          point to lower job destruction, greater retention at continuing establishments, and less
-          reallocation rather than stronger job creation at new establishments. Social capital
-          appears to operate more as adaptive capacity than shock insulation.
-        </div>
-      </details>
+  
+<!-- PAPER 6 -->
+<div class="home-paper">
+  <div class="home-paper-title">
+    Social Capital and Local Economic Recovery: Evidence from the COVID-19 Shock
+  </div>
+
+  <div class="home-paper-authors">
+    With Caroline Welter and Timothy Zhuang.
+    <span class="home-paper-status">Working paper.</span>
+  </div>
+
+  <div class="home-paper-actions">
+    <details class="home-abstract">
+      <summary>Abstract</summary>
+      <div class="home-abstract-text">
+        We examine whether pre-existing social capital shapes local recovery following
+        the COVID-19 recession. Combining county-level social capital with a shift-share
+        measure of predicted employment exposure, we distinguish resistance from adaptive
+        capacity. Social capital provides little initial protection, but similarly exposed
+        counties with greater social capital recover faster. For a one-standard-deviation
+        adverse exposure, one standard deviation higher social capital is associated with a
+        0.39 percent improvement in relative employment between impact and 2022–2023.
+        Business dynamics point to lower job destruction and greater retention at continuing
+        establishments, consistent with social capital facilitating coordination and reducing the
+        costs of maintaining relationships during disruptions.
+      </div>
+    </details>
+
     <a class="home-paper-pdf"
        href="https://dcenturiao.github.io/research-papers/social-capital/paper.pdf"
        target="_blank" rel="noopener noreferrer">
-    <i class="far fa-file-pdf"></i> Draft PDF
+      <i class="far fa-file-pdf"></i> Draft PDF
     </a>
-    </div>
   </div>
+</div>
+
 
   <!-- PAPER 7 -->
   <div class="home-paper">
