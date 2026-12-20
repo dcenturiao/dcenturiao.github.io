@@ -168,43 +168,6 @@ Before pursuing my doctoral studies, I gained professional experience in both th
     Regional, Urban, and Public Economics
   </h3>
 
-  <!-- PAPER 1 -->
-  <div class="home-paper">
-    <div class="home-paper-title">
-      When Is a Commute "Reverse"? Network Centrality and the Geography of Urban Labor Markets
-    </div>
-    <div class="home-paper-authors">
-      With Eli Kochersperger.
-      <span class="home-paper-status">Under review.</span>
-    </div>
-    <div class="home-paper-actions">
-      <details class="home-abstract">
-        <summary>Abstract</summary>
-        <div class="home-abstract-text">
-          Reverse commuting has a familiar monocentric meaning: travel from a central res-
-          idential area toward suburban employment. Yet an origin–destination matrix does
-          not identify a commute as reverse without first specifying the metropolitan hierarchy
-          relative to which its direction is judged. We develop a network-based measure that
-          uses the stationary structure of the full tract-to-tract commuting system to identify
-          counter-directional flows. Under a conventional near-monocentric configuration with
-          predominantly inward commuting, the measure recovers the familiar classification of
-          outward trips as reverse. In polycentric systems, the same rule remains operational
-          without requiring a unique CBD or a predetermined core–periphery boundary. Applying 
-          the method to U.S. Census LODES data, we show that network, distance-based,
-          and local inflow–outflow classifications imply substantially different levels and geographies 
-          of reverse commuting across metropolitan areas. These differences demonstrate
-          that empirical conclusions about commute direction depend materially on the urban
-          hierarchy embedded in the measurement rule.
-        </div>
-      </details>
-      <a class="home-paper-pdf"
-         href="https://dcenturiao.github.io/research-papers/reverse-commute/paper.pdf"
-         target="_blank" rel="noopener noreferrer">
-        <i class="far fa-file-pdf"></i> Draft PDF
-      </a>
-    </div>
-  </div>
-
   <!-- PAPER 2 -->
   <div class="home-paper">
     <div class="home-paper-title">
