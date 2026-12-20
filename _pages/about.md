@@ -160,7 +160,7 @@ Before pursuing my doctoral studies, I gained professional experience in both th
 
 ---
 
-<h2>Selected Working Papers</h2>
+<h2>Working Papers</h2>
 
 <div class="home-research">
 
@@ -168,7 +168,7 @@ Before pursuing my doctoral studies, I gained professional experience in both th
     Regional, Urban, and Public Economics
   </h3>
 
-  <!-- PAPER 2 -->
+  <!-- PAPER 1 -->
   <div class="home-paper">
     <div class="home-paper-title">
       Does Off-Farm Work Help Farms Survive? Evidence from U.S. Counties
@@ -203,7 +203,7 @@ Before pursuing my doctoral studies, I gained professional experience in both th
     </div>
   </div>
 
-  <!-- PAPER 3 -->
+  <!-- PAPER 2 -->
   <div class="home-paper">
     <div class="home-paper-title">
       The Effectiveness of Speed Enforcement Policies in Congested Cities
@@ -242,11 +242,142 @@ Before pursuing my doctoral studies, I gained professional experience in both th
     </div>
   </div>
 
+  
+<!-- PAPER 3 -->
+<div class="home-paper">
+  <div class="home-paper-title">
+    The Changing Geography of U.S. Crop Production, 1890–2017:
+    A Spatial Shift-Share Decomposition
+  </div>
+
+  <div class="home-paper-authors">
+    <span class="home-paper-status">Submitted.</span>
+  </div>
+
+  <div class="home-paper-actions">
+    <details class="home-abstract">
+      <summary>Abstract</summary>
+      <div class="home-abstract-text">
+        We examine how the geography of U.S. crop acreage changed from
+        1890 to 2017. Using state data for nine crops, we decompose
+        acreage changes into national growth, crop-mix, and state-crop
+        reallocation components, further separating reallocation into
+        neighborhood and local effects. National acreage expanded
+        before 1950 and contracted thereafter. Crop-mix effects were
+        negative for most historical crops after 1950, while corn and
+        soybeans gained importance. Neighborhood effects account for
+        36–51 percent of spatial reallocation. The analysis
+        distinguishes national, crop-specific, regional, and local
+        contributions to long-run changes in agricultural land
+        allocation.
+      </div>
+    </details>
+
+    <!-- Uncomment when the PDF has been published
+    <a class="home-paper-pdf"
+       href="https://dcenturiao.github.io/research-papers/historical-shift-share/paper.pdf"
+       target="_blank" rel="noopener noreferrer">
+      <i class="far fa-file-pdf"></i> Draft PDF
+    </a>
+    -->
+  </div>
+</div>
+
+
+<!-- PAPER 4 -->
+<div class="home-paper">
+  <div class="home-paper-title">
+    Geographic Patterns of Farm Diversification Across U.S. States
+  </div>
+
+  <div class="home-paper-authors">
+    With Claudia Schmidt and Stephan Goetz.
+    <span class="home-paper-status">Submitted.</span>
+  </div>
+
+  <div class="home-paper-actions">
+    <details class="home-abstract">
+      <summary>Abstract</summary>
+      <div class="home-abstract-text">
+        This study examines how farm participation in direct-to-consumer
+        sales and agritourism changed across U.S. states between 2017
+        and 2022. The average state share of farms participating in
+        these activities changed little, but this stability masks
+        substantial geographic variation. Several Northeastern states
+        experienced increases, while declines were more common in
+        parts of the West. State characteristics related to
+        consumer-market access and agricultural structure are more
+        consistently associated with these changes than producer
+        demographics or broad geographic characteristics. The findings
+        highlight why regional context matters for understanding
+        opportunities for farm diversification and suggest that
+        regional development strategies should account for differences
+        in both market access and existing agricultural structure.
+      </div>
+    </details>
+
+    <!-- Uncomment when the PDF has been published
+    <a class="home-paper-pdf"
+       href="https://dcenturiao.github.io/research-papers/farm-diversification/paper.pdf"
+       target="_blank" rel="noopener noreferrer">
+      <i class="far fa-file-pdf"></i> Draft PDF
+    </a>
+    -->
+  </div>
+</div>
+
+
+<!-- PAPER 5 -->
+<div class="home-paper">
+  <div class="home-paper-title">
+    Measuring Innovation Across Federal Agencies:
+    Evidence from SBIR/STTR Awards in Agriculture
+  </div>
+
+  <div class="home-paper-authors">
+    With Zheng Tian, Stephan Goetz, and Luyi Han.
+    <span class="home-paper-status">Submitted.</span>
+  </div>
+
+  <div class="home-paper-actions">
+    <details class="home-abstract">
+      <summary>Abstract</summary>
+      <div class="home-abstract-text">
+        Federal research funding is organized around agency missions,
+        but the technologies it supports often have applications
+        across multiple fields. Applying a machine-learning (ML)
+        text classifier to the U.S. Small Business Innovation
+        Research and Small Business Technology Transfer (SBIR/STTR)
+        awards dataset, we identify 2,295 high-confidence
+        agriculture-related awards funded by other federal agencies,
+        beyond the 3,971 funded by the U.S. Department of Agriculture
+        (USDA), expanding the measured agricultural innovation
+        portfolio by 57.8% and adding $1.057 billion in award value.
+        These awards span multiple agricultural technologies and
+        agency missions, changing the observed technological
+        composition and geographic distribution of federally
+        supported agricultural innovation. The results demonstrate
+        that classifications based solely on funding agencies can
+        underestimate the scale and overlook important dimensions
+        of federally supported research with agricultural applications.
+      </div>
+    </details>
+
+    <!-- Uncomment when the PDF has been published
+    <a class="home-paper-pdf"
+       href="https://dcenturiao.github.io/research-papers/sbir-innovation/paper.pdf"
+       target="_blank" rel="noopener noreferrer">
+      <i class="far fa-file-pdf"></i> Draft PDF
+    </a>
+    -->
+  </div>
+</div>
+
   <h3 class="home-research-category">
     Macroeconomics
   </h3>
 
-  <!-- PAPER 4 -->
+  <!-- PAPER 1 -->
   <div class="home-paper">
     <div class="home-paper-title">
       Re-examining the Framework for Macro Modeling of Monetary Policy and Regional Housing
@@ -281,7 +412,7 @@ Before pursuing my doctoral studies, I gained professional experience in both th
     </div>
   </div>
 
-  <!-- PAPER 5 -->
+  <!-- PAPER 2 -->
   <div class="home-paper">
     <div class="home-paper-title">
       Measuring the Outdoor Recreation Economy at the Sub-State Level
@@ -314,7 +445,7 @@ Before pursuing my doctoral studies, I gained professional experience in both th
   </div>
 
   
-<!-- PAPER 6 -->
+<!-- PAPER 3 -->
 <div class="home-paper">
   <div class="home-paper-title">
     Social Capital and Local Economic Recovery: Evidence from the COVID-19 Shock
@@ -351,7 +482,7 @@ Before pursuing my doctoral studies, I gained professional experience in both th
 </div>
 
 
-  <!-- PAPER 7 -->
+  <!-- PAPER 4 -->
   <div class="home-paper">
     <div class="home-paper-title">
       On the government growth: a partial equilibrium macroeconomic growth model to explain cross-country government expenditure
