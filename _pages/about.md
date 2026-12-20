@@ -311,8 +311,9 @@ Before pursuing my doctoral studies, I gained professional experience in both th
         in both market access and existing agricultural structure.
       </div>
     </details>
+    
     <a class="home-paper-pdf"
-         href="https://dcenturiao.github.io/research-papers/farmer-diversification/paper.pdf"
+         href="https://dcenturiao.github.io/research-papers/farmer_diversification/paper.pdf"
          target="_blank" rel="noopener noreferrer">
         <i class="far fa-file-pdf"></i> Draft PDF
       </a>
