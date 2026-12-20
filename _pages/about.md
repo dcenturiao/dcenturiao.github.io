@@ -246,8 +246,7 @@ Before pursuing my doctoral studies, I gained professional experience in both th
 <!-- PAPER 3 -->
 <div class="home-paper">
   <div class="home-paper-title">
-    The Changing Geography of U.S. Crop Production, 1890–2017:
-    A Spatial Shift-Share Decomposition
+    The Changing Geography of U.S. Crop Production, 1890–2017: A Spatial Shift-Share Decomposition
   </div>
 
   <div class="home-paper-authors">
@@ -272,14 +271,11 @@ Before pursuing my doctoral studies, I gained professional experience in both th
         allocation.
       </div>
     </details>
-
-    <!-- Uncomment when the PDF has been published
     <a class="home-paper-pdf"
-       href="https://dcenturiao.github.io/research-papers/historical-shift-share/paper.pdf"
-       target="_blank" rel="noopener noreferrer">
-      <i class="far fa-file-pdf"></i> Draft PDF
-    </a>
-    -->
+         href="https://dcenturiao.github.io/research-papers/historical-shift-share/paper.pdf"
+         target="_blank" rel="noopener noreferrer">
+        <i class="far fa-file-pdf"></i> Draft PDF
+      </a>
   </div>
 </div>
 
@@ -315,14 +311,11 @@ Before pursuing my doctoral studies, I gained professional experience in both th
         in both market access and existing agricultural structure.
       </div>
     </details>
-
-    <!-- Uncomment when the PDF has been published
     <a class="home-paper-pdf"
-       href="https://dcenturiao.github.io/research-papers/farm-diversification/paper.pdf"
-       target="_blank" rel="noopener noreferrer">
-      <i class="far fa-file-pdf"></i> Draft PDF
-    </a>
-    -->
+         href="https://dcenturiao.github.io/research-papers/farm-diversification/paper.pdf"
+         target="_blank" rel="noopener noreferrer">
+        <i class="far fa-file-pdf"></i> Draft PDF
+      </a>
   </div>
 </div>
 
@@ -330,8 +323,7 @@ Before pursuing my doctoral studies, I gained professional experience in both th
 <!-- PAPER 5 -->
 <div class="home-paper">
   <div class="home-paper-title">
-    Measuring Innovation Across Federal Agencies:
-    Evidence from SBIR/STTR Awards in Agriculture
+    Measuring Innovation Across Federal Agencies: Evidence from SBIR/STTR Awards in Agriculture
   </div>
 
   <div class="home-paper-authors">
@@ -485,7 +477,7 @@ Before pursuing my doctoral studies, I gained professional experience in both th
   <!-- PAPER 4 -->
   <div class="home-paper">
     <div class="home-paper-title">
-      On the government growth: a partial equilibrium macroeconomic growth model to explain cross-country government expenditure
+      On the government growth
     </div>
     <div class="home-paper-authors">
       With Vinicius Cicero.
